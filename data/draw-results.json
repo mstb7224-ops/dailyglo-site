@@ -4,5 +4,11 @@
     "twoDDown": "06",
     "source": "https://www.glo.or.th/api/lottery/getLatestLottery",
     "verifiedAt": "2026-11-30T21:40:23Z"
+  },
+  "2026-12-01": {
+    "firstPrize": "272375",
+    "twoDDown": "83",
+    "source": "https://www.glo.or.th/api/lottery/getLatestLottery",
+    "verifiedAt": "2026-12-01T10:12:10Z"
   }
 }
